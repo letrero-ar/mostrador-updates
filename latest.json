@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "releaseNotes": "Ahora podés usar Mostrador POS en pantalla completa. Podés entrar y salir con Alt+Enter o con el botón «Pantalla completa» de la barra lateral.\n\nLa aplicación ahora se abre en pantalla completa por defecto. Si preferís que se abra como una ventana, desactivá «Iniciar en pantalla completa» en Configuración, dentro de Apariencia.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.1/MostradorPOS-1.0.1-setup-x64.exe",
-  "sha256": "4d6f0d916150c9db3f83b855888abc06c9e9a447a2c132aeded982ed91ea2c9c"
+  "version": "1.0.2",
+  "releaseNotes": "Ahora Mostrador POS incluye nuevos temas para cambiar su aspecto. Podés elegirlos en Configuración, dentro de Apariencia.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.2/MostradorPOS-1.0.2-setup-x64.exe",
+  "sha256": "0860008df043a07b772e7baafd0a00c4eaf1d32eb1dd03bb1c641298aa3b2f3b"
 }
