@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "releaseNotes": "Versión inicial de Mostrador POS.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.0/MostradorPOS-1.0.0-setup-x64.exe",
+  "sha256": "c9f7c4d0eaeb8a672e357ff162ec6e41b49651031799112b6db64f02557e7e4e"
+}
