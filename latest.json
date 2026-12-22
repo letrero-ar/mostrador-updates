@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "releaseNotes": "Ahora Mostrador POS incluye nuevos temas para cambiar su aspecto. Podés elegirlos en Configuración, dentro de Apariencia.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.2/MostradorPOS-1.0.2-setup-x64.exe",
-  "sha256": "0860008df043a07b772e7baafd0a00c4eaf1d32eb1dd03bb1c641298aa3b2f3b"
+  "version": "1.0.3",
+  "releaseNotes": "Ahora podés seguir trabajando mientras Mostrador POS descarga la actualización. Un aviso te muestra el progreso y, cuando está lista, elegís cuándo instalarla con «Instalar y reiniciar».\n\nEn Configuración agregamos la pestaña Actualizaciones para buscar actualizaciones, ver las novedades e instalar la versión disponible.\n\nSi una versión no te interesa por ahora, podés elegir «Saltar versión» en el aviso. Seguirá disponible para instalar desde la pestaña Actualizaciones.\n\nLa app ahora descarga la actualización sin necesidad de abrir el navegador.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.3/MostradorPOS-1.0.3-setup-x64.exe",
+  "sha256": "49c1a2bb4a379f4e191c8588324db3135cbbd209a8cb9cca66e76318aeaf3d7e"
 }
