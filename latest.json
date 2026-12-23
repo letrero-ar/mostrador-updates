@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "releaseNotes": "Ahora podés seguir trabajando mientras Mostrador POS descarga la actualización. Un aviso te muestra el progreso y, cuando está lista, elegís cuándo instalarla con «Instalar y reiniciar».\n\nEn Configuración agregamos la pestaña Actualizaciones para buscar actualizaciones, ver las novedades e instalar la versión disponible.\n\nSi una versión no te interesa por ahora, podés elegir «Saltar versión» en el aviso. Seguirá disponible para instalar desde la pestaña Actualizaciones.\n\nLa app ahora descarga la actualización sin necesidad de abrir el navegador.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.3/MostradorPOS-1.0.3-setup-x64.exe",
-  "sha256": "49c1a2bb4a379f4e191c8588324db3135cbbd209a8cb9cca66e76318aeaf3d7e"
+  "version": "1.0.4",
+  "releaseNotes": "En Apariencia sumamos la opción para mostrar u ocultar el teclado numérico en Ventas. Por defecto el teclado queda oculto y el resumen de venta ocupa todo el espacio disponible.\n\nTambién en Apariencia podés ajustar el tamaño del texto entre 50% y 200% para ver todo más grande o más chico.\n\nEl tema inicial ahora es DaisyUI Light.\n\nEn Productos, al escanear un código de barras se abre el producto sin necesidad de hacer clic en el buscador. Si hay un solo resultado, aparece su ficha con todas las acciones disponibles: editar, ajustar stock, movimientos, activar o desactivar, y eliminar.\n\nEn los listados con columna de acciones, ahora podés hacer doble clic sobre un ítem para abrir su primera acción.\n\nEn Dispositivos, «Probar impresión» ahora imprime un ticket de ejemplo con los datos de tu comercio, un descuento y un pago con tarjeta para que veas cómo queda configurado.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.4/MostradorPOS-1.0.4-setup-x64.exe",
+  "sha256": "40f9de7463c74eb11fa6e3c610b49297a5b325f86826b34de419859181e37ee6"
 }
