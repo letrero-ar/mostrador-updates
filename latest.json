@@ -1,1 +1,6 @@
-{"version": "1.0.5", "releaseNotes": "Ahora la rueda del mouse ya no modifica los selectores, los campos numéricos ni las fechas. Si pasás la rueda sobre uno de estos controles, se desplaza la pantalla sin cambiar su valor.", "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.5/MostradorPOS-1.0.5-setup-x64.exe", "sha256": "60e54d623d06da3e79369252e5e663e647013ed8e2c3f9cb3106c44693d9a935"}
+{
+  "version": "1.0.6",
+  "releaseNotes": "Ahora al iniciar sesión aparece una pantalla de carga animada mientras se prepara el sistema, y la pantalla de Ventas se abre más rápido. Las demás secciones (Productos, Compras, Proveedores, Caja, Reportes y Configuración) se cargan recién cuando las abrís por primera vez, con un indicador mientras cargan. Así la aplicación responde mejor, incluso con muchos productos e imágenes.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.6/MostradorPOS-1.0.6-setup-x64.exe",
+  "sha256": "a97eef6446562282d38b2a160d286c4b3b4bcd3d6629748afb44e76428c0a1fa"
+}
