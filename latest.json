@@ -1,6 +1,1 @@
-{
-  "version": "1.0.4",
-  "releaseNotes": "En Apariencia sumamos la opción para mostrar u ocultar el teclado numérico en Ventas. Por defecto el teclado queda oculto y el resumen de venta ocupa todo el espacio disponible.\n\nTambién en Apariencia podés ajustar el tamaño del texto entre 50% y 200% para ver todo más grande o más chico.\n\nEl tema inicial ahora es DaisyUI Light.\n\nEn Productos, al escanear un código de barras se abre el producto sin necesidad de hacer clic en el buscador. Si hay un solo resultado, aparece su ficha con todas las acciones disponibles: editar, ajustar stock, movimientos, activar o desactivar, y eliminar.\n\nEn los listados con columna de acciones, ahora podés hacer doble clic sobre un ítem para abrir su primera acción.\n\nEn Dispositivos, «Probar impresión» ahora imprime un ticket de ejemplo con los datos de tu comercio, un descuento y un pago con tarjeta para que veas cómo queda configurado.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.4/MostradorPOS-1.0.4-setup-x64.exe",
-  "sha256": "40f9de7463c74eb11fa6e3c610b49297a5b325f86826b34de419859181e37ee6"
-}
+{"version": "1.0.5", "releaseNotes": "Ahora la rueda del mouse ya no modifica los selectores, los campos numéricos ni las fechas. Si pasás la rueda sobre uno de estos controles, se desplaza la pantalla sin cambiar su valor.", "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.5/MostradorPOS-1.0.5-setup-x64.exe", "sha256": "60e54d623d06da3e79369252e5e663e647013ed8e2c3f9cb3106c44693d9a935"}
