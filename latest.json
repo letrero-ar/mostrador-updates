@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "releaseNotes": "Ahora al iniciar sesión aparece una pantalla de carga animada mientras se prepara el sistema, y la pantalla de Ventas se abre más rápido. Las demás secciones (Productos, Compras, Proveedores, Caja, Reportes y Configuración) se cargan recién cuando las abrís por primera vez, con un indicador mientras cargan. Así la aplicación responde mejor, incluso con muchos productos e imágenes.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.6/MostradorPOS-1.0.6-setup-x64.exe",
-  "sha256": "a97eef6446562282d38b2a160d286c4b3b4bcd3d6629748afb44e76428c0a1fa"
+  "version": "1.0.7",
+  "releaseNotes": "Sacamos las categorías de Productos. Ahora cargás y editás cada producto solo con su nombre, código de barras, precio, costo y stock, sin tener que elegir una categoría. En Productos ya no aparecen la columna, el filtro ni el botón de Categorías, y al buscar productos en Ventas se muestra solo la información del producto sin la categoría. La búsqueda en Ventas y en el selector de productos ahora encuentra por nombre o código de barras.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.7/MostradorPOS-1.0.7-setup-x64.exe",
+  "sha256": "50659c4b8755116bfc4556f1bc28fe799a8b011601440b2f4b001cca860c4689"
 }
