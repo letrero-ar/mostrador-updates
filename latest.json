@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "releaseNotes": "Ahora podés ordenar la lista de Productos tocando el encabezado de cada columna (Producto, Código de barras, Stock, Costo o Precio) y, con el nuevo selector «Ordenar por», también por fecha de creación y fecha de actualización.\n\nSacamos la opción de activar y desactivar productos: todos los productos están siempre activos, así no hay confusiones. También quitamos la columna, el filtro y los botones de Estado.\n\nEn Cierre de caja agregamos el botón «Usar esperado» al lado de Efectivo contado, que completa el campo con el efectivo esperado de la caja. En Abrir caja agregamos «Último cierre», que completa el Fondo inicial con el efectivo contado del último cierre.\n\nEn Ventas, los avisos ahora aparecen en un recuadro propio arriba de Último producto, siempre visible y con letras más grandes y marcadas, así no se pasa nada por alto y el Resumen de venta no se mueve.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.8/MostradorPOS-1.0.8-setup-x64.exe",
-  "sha256": "9680354e7e89aa8c970d0c76d1ba985a16437df16a70c00ff423a3048ceb6ada"
+  "version": "1.0.9",
+  "releaseNotes": "Ahora podés guardar una copia de tus copias automáticas en una carpeta sincronizada de OneDrive, Google Drive, Dropbox o iCloud. Elegí la carpeta desde Configuración → Copias de seguridad, en la tarjeta «Carpeta sincronizada», y Mostrador POS copia ahí la copia automática más reciente y las nuevas a medida que se crean. El programa de sincronización que uses se encarga de subirlas a la nube; la app no puede confirmar si llegaron.\n\nEsa carpeta conserva las últimas 7 copias, igual que en la PC. Podés cambiar o quitar la carpeta cuando quieras: las copias que ya están ahí no se mueven ni se borran, y las copias locales se siguen guardando igual.\n\nSi preferís, podés seguir usando la copia en Google Drive como hasta ahora.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.9/MostradorPOS-1.0.9-setup-x64.exe",
+  "sha256": "237b83d85bbd19077dd64e7331bc43251c4557477f75b4dfe5c15df008336415"
 }
