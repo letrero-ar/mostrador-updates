@@ -1,6 +1,48 @@
 {
-  "version": "1.0.9",
-  "releaseNotes": "Ahora podés guardar una copia de tus copias automáticas en una carpeta sincronizada de OneDrive, Google Drive, Dropbox o iCloud. Elegí la carpeta desde Configuración → Copias de seguridad, en la tarjeta «Carpeta sincronizada», y Mostrador POS copia ahí la copia automática más reciente y las nuevas a medida que se crean. El programa de sincronización que uses se encarga de subirlas a la nube; la app no puede confirmar si llegaron.\n\nEsa carpeta conserva las últimas 7 copias, igual que en la PC. Podés cambiar o quitar la carpeta cuando quieras: las copias que ya están ahí no se mueven ni se borran, y las copias locales se siguen guardando igual.\n\nSi preferís, podés seguir usando la copia en Google Drive como hasta ahora.",
-  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.9/MostradorPOS-1.0.9-setup-x64.exe",
-  "sha256": "237b83d85bbd19077dd64e7331bc43251c4557477f75b4dfe5c15df008336415"
+  "version": "1.0.12",
+  "releaseNotes": "Ahora podés vender productos sin stock si activás la opción «Permitir vender productos sin stock» en Configuración → Negocio, dentro de «Ventas sin stock». Al cobrar, el stock se descuenta hasta quedar en 0 y nunca pasa a negativo.\n\nTambién sumamos cantidades con decimales (hasta 3 decimales) en ventas, compras y ajustes de stock, junto con un campo opcional de unidad en cada producto (por ejemplo kg, g, l o m) para verlo en el catálogo y en Ventas.\n\nAdemás, el costo ahora es opcional al crear o editar productos, y desde Configuración → Actualizaciones podés consultar el historial de novedades de la versión instalada y de versiones anteriores.",
+  "installerUrl": "https://github.com/letrero-ar/mostrador-updates/releases/download/v1.0.12/MostradorPOS-1.0.12-setup-x64.exe",
+  "sha256": "f7aaf5f84bd76db6a90f1bd52a8fedcfafcdfbc661b3a38e2c6dc2e2a747c20d",
+  "history": [
+    {
+      "version": "1.0.12",
+      "releaseNotes": "Ahora podés vender productos sin stock si activás la opción «Permitir vender productos sin stock» en Configuración → Negocio, dentro de «Ventas sin stock». Al cobrar, el stock se descuenta hasta quedar en 0 y nunca pasa a negativo.\n\nTambién sumamos cantidades con decimales (hasta 3 decimales) en ventas, compras y ajustes de stock, junto con un campo opcional de unidad en cada producto (por ejemplo kg, g, l o m) para verlo en el catálogo y en Ventas.\n\nAdemás, el costo ahora es opcional al crear o editar productos, y desde Configuración → Actualizaciones podés consultar el historial de novedades de la versión instalada y de versiones anteriores."
+    },
+    {
+      "version": "1.0.9",
+      "releaseNotes": "Ahora podés guardar una copia de tus copias automáticas en una carpeta sincronizada de OneDrive, Google Drive, Dropbox o iCloud. Elegí la carpeta desde Configuración → Copias de seguridad, en la tarjeta «Carpeta sincronizada», y Mostrador POS copia ahí la copia automática más reciente y las nuevas a medida que se crean. El programa de sincronización que uses se encarga de subirlas a la nube; la app no puede confirmar si llegaron.\n\nEsa carpeta conserva las últimas 7 copias, igual que en la PC. Podés cambiar o quitar la carpeta cuando quieras: las copias que ya están ahí no se mueven ni se borran, y las copias locales se siguen guardando igual.\n\nSi preferís, podés seguir usando la copia en Google Drive como hasta ahora."
+    },
+    {
+      "version": "1.0.8",
+      "releaseNotes": "Ahora podés ordenar la lista de Productos tocando el encabezado de cada columna (Producto, Código de barras, Stock, Costo o Precio) y, con el nuevo selector «Ordenar por», también por fecha de creación y fecha de actualización.\n\nSacamos la opción de activar y desactivar productos: todos los productos están siempre activos, así no hay confusiones. También quitamos la columna, el filtro y los botones de Estado.\n\nEn Cierre de caja agregamos el botón «Usar esperado» al lado de Efectivo contado, que completa el campo con el efectivo esperado de la caja. En Abrir caja agregamos «Último cierre», que completa el Fondo inicial con el efectivo contado del último cierre.\n\nEn Ventas, los avisos ahora aparecen en un recuadro propio arriba de Último producto, siempre visible y con letras más grandes y marcadas, así no se pasa nada por alto y el Resumen de venta no se mueve."
+    },
+    {
+      "version": "1.0.7",
+      "releaseNotes": "Sacamos las categorías de Productos. Ahora cargás y editás cada producto solo con su nombre, código de barras, precio, costo y stock, sin tener que elegir una categoría. En Productos ya no aparecen la columna, el filtro ni el botón de Categorías, y al buscar productos en Ventas se muestra solo la información del producto sin la categoría. La búsqueda en Ventas y en el selector de productos ahora encuentra por nombre o código de barras."
+    },
+    {
+      "version": "1.0.6",
+      "releaseNotes": "Ahora al iniciar sesión aparece una pantalla de carga animada mientras se prepara el sistema, y la pantalla de Ventas se abre más rápido. Las demás secciones (Productos, Compras, Proveedores, Caja, Reportes y Configuración) se cargan recién cuando las abrís por primera vez, con un indicador mientras cargan. Así la aplicación responde mejor, incluso con muchos productos e imágenes."
+    },
+    {
+      "version": "1.0.5",
+      "releaseNotes": "Ahora la rueda del mouse ya no modifica los selectores, los campos numéricos ni las fechas. Si pasás la rueda sobre uno de estos controles, se desplaza la pantalla sin cambiar su valor."
+    },
+    {
+      "version": "1.0.4",
+      "releaseNotes": "En Apariencia sumamos la opción para mostrar u ocultar el teclado numérico en Ventas. Por defecto el teclado queda oculto y el resumen de venta ocupa todo el espacio disponible.\n\nTambién en Apariencia podés ajustar el tamaño del texto entre 50% y 200% para ver todo más grande o más chico.\n\nEl tema inicial ahora es DaisyUI Light.\n\nEn Productos, al escanear un código de barras se abre el producto sin necesidad de hacer clic en el buscador. Si hay un solo resultado, aparece su ficha con todas las acciones disponibles: editar, ajustar stock, movimientos, activar o desactivar, y eliminar.\n\nEn los listados con columna de acciones, ahora podés hacer doble clic sobre un ítem para abrir su primera acción.\n\nEn Dispositivos, «Probar impresión» ahora imprime un ticket de ejemplo con los datos de tu comercio, un descuento y un pago con tarjeta para que veas cómo queda configurado."
+    },
+    {
+      "version": "1.0.3",
+      "releaseNotes": "Ahora podés seguir trabajando mientras Mostrador POS descarga la actualización. Un aviso te muestra el progreso y, cuando está lista, elegís cuándo instalarla con «Instalar y reiniciar».\n\nEn Configuración agregamos la pestaña Actualizaciones para buscar actualizaciones, ver las novedades e instalar la versión disponible.\n\nSi una versión no te interesa por ahora, podés elegir «Saltar versión» en el aviso. Seguirá disponible para instalar desde la pestaña Actualizaciones.\n\nLa app ahora descarga la actualización sin necesidad de abrir el navegador."
+    },
+    {
+      "version": "1.0.2",
+      "releaseNotes": "Ahora Mostrador POS incluye nuevos temas para cambiar su aspecto. Podés elegirlos en Configuración, dentro de Apariencia."
+    },
+    {
+      "version": "1.0.1",
+      "releaseNotes": "Ahora podés usar Mostrador POS en pantalla completa. Podés entrar y salir con Alt+Enter o con el botón «Pantalla completa» de la barra lateral.\n\nLa aplicación ahora se abre en pantalla completa por defecto. Si preferís que se abra como una ventana, desactivá «Iniciar en pantalla completa» en Configuración, dentro de Apariencia."
+    }
+  ]
 }
